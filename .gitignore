@@ -25,3 +25,8 @@ dist-ssr
 
 # Client
 client/node_modules
+
+#server
+# server/app/__pycache__
+# server/app/api/__pycache__
+**/**/__pycache__
