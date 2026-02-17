@@ -1,18 +1,8 @@
 import Header from "../components/Header";
 import ChatInput from "../components/ChatInput";
 import Sidebar from "../components/Sidebar";
-import axios from "axios";
-import { useEffect } from "react";
-import { config } from "../config/config";
 
 const HomePage = () => {
-    useEffect(() => {
-        const loadData = async () => {
-            const res = await axios.get(`${config.VITE_API_SERVER_BASE_URL}`);
-            console.log(res.data);
-        };
-        loadData();
-    }, []);
     return (
         <div className="flex h-screen bg-gray-900 text-white">
             <Sidebar />
